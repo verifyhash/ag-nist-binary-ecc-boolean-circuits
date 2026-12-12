@@ -1,0 +1,31 @@
+{
+  "title": "Algebraic-Geometry Zero-NOT Boolean Circuits, Explicit (U,V,W) Bilinear Decompositions, and Bristol Fashion Netlists for NIST Binary ECC Fields GF(2^163) (846 AND), GF(2^192) (999 AND), GF(2^233) (1,217 AND), GF(2^256) (1,320 AND), and GF(2^283) (1,491 AND) at AD=1",
+  "upload_type": "software",
+  "description": "<p>Six verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR}, five plain-text explicit (U, V, W) bilinear decompositions, and five native Bristol Fashion circuits instantiating Chudnovsky-Chudnovsky algebraic-geometry interpolation on the genus-12 Hermitian quotient Q12: z^4+z^2+z=x^9 (over GF(2) and GF(4)) and genus-28 Hermitian curve H8: y^8+y=x^9 (over GF(2)) at AND-depth AD=1. Improves all three published NIST binary ECC benchmarks in Ballet-Bonnecaze-Tukumuli (2016) / Ballet et al. (Russian Math. Surveys 2021, Table 3): GF(2^163) (NIST B-163/K-163) at 846 ANDs (-60 ANDs, -6.6% vs 906, plus 7,614-AND AD=9 Itoh-Tsujii inverter), GF(2^233) (NIST B-233/K-233) at 1,217 ANDs (-123 ANDs, -9.2% vs 1,340), and GF(2^283) (NIST B-283/K-283) at 1,491 ANDs (-177 ANDs, -10.6% vs 1,668); plus GF(2^192) at 999 ANDs (5.203 AND/bit) and GF(2^256) at 1,320 ANDs (-20 ANDs and -3,638 total gates vs doi:10.5281/zenodo.25113543). Every AD=1 multiplier is independently algebraically proven exact over all 2^(2m) input pairs (up to 2^566 pairs) across its .slp netlist, plain-text (U,V,W) tensor, and Bristol Fashion file.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Chudnovsky-Chudnovsky",
+    "Hermitian curve",
+    "algebraic geometry",
+    "bilinear complexity",
+    "tensor rank",
+    "NIST binary curves",
+    "GF(2^163)",
+    "GF(2^192)",
+    "GF(2^233)",
+    "GF(2^256)",
+    "GF(2^283)",
+    "Bristol Fashion",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}

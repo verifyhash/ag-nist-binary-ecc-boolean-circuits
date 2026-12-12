@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these Algebraic-Geometry NIST Binary ECC Boolean circuits, (U, V, W) bilinear decompositions, or Bristol Fashion files (GF(2^163), GF(2^192), GF(2^233), GF(2^256), GF(2^283)), please cite this release."
+title: "Algebraic-Geometry Zero-NOT Boolean Circuits, Explicit (U,V,W) Bilinear Decompositions, and Bristol Fashion Netlists for NIST Binary ECC Fields GF(2^163) (846 AND), GF(2^192) (999 AND), GF(2^233) (1,217 AND), GF(2^256) (1,320 AND), and GF(2^283) (1,491 AND) at AD=1"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ag-nist-binary-ecc-boolean-circuits"
